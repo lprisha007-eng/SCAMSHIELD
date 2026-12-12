@@ -80,7 +80,6 @@ SCAMSHIELD/
 ### Emergency Help Centre
 ![Emergency Help](Screenshots/Screenshot_2026-12-12_085713.png)
 
-
 ## Customizing detection rules
 Edit `data/rules.json`. Each rule has:
 - `title`: short warning name
