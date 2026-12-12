@@ -61,6 +61,19 @@ SCAMSHIELD/
     └── app.js
 ```
 
+## 📸 Screenshots
+### Awareness Zone
+![Awareness Zone](Screenshots/Awareness_Zone.png)
+
+### Cyber Safety Quiz
+![Cyber Quiz](Screenshots/Cyber_Quiz.png)
+
+### URL Safety Scanner
+![URL Safety Scanner](Screenshots/URL_Safety_Scanner.png)
+
+### Emergency Help Centre
+![Emergency Help](Screenshots/Emergency_Help.png)
+
 ## Important limitations and privacy notes
 - This is an educational prototype, not a certified security product.
 - The message checker uses editable regular-expression rules; it is not an AI model and may miss scams or flag legitimate messages.
