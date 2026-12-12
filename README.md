@@ -70,6 +70,7 @@ SCAMSHIELD/
 - The app does not intentionally save submitted message text or screenshots. Flask's development server may still print request metadata in its terminal.
 - Use official channels to verify messages and report incidents.
 
+
 ## Customizing detection rules
 Edit `data/rules.json`. Each rule has:
 - `title`: short warning name
