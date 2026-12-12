@@ -1,0 +1,17 @@
+[
+  {
+    "tag": "Internship awareness",
+    "title": "Beware of offers asking for a joining fee",
+    "description": "Training example: verify internship offers on the organization's official careers page."
+  },
+  {
+    "tag": "UPI awareness",
+    "title": "A PIN is not needed to receive money",
+    "description": "Training example: never enter a UPI PIN to accept an incoming payment."
+  },
+  {
+    "tag": "KYC awareness",
+    "title": "Don't use unexpected KYC links",
+    "description": "Training example: open your bank's official app or contact it using verified details."
+  }
+]

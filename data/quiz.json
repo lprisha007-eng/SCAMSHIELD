@@ -1,0 +1,52 @@
+[
+  {
+    "question": "A caller says you must share your UPI PIN to receive money. What should you do?",
+    "options": [
+      "Share it if they sound official",
+      "Never share it; end the call and verify independently",
+      "Send an OTP instead"
+    ],
+    "answer": 1,
+    "explanation": "A UPI PIN authorizes payments. It is not needed to receive money."
+  },
+  {
+    "question": "You receive an internship offer asking for a registration fee. What is the safest first step?",
+    "options": [
+      "Pay quickly to reserve the role",
+      "Forward your ID documents",
+      "Verify the role through the company's official careers channel"
+    ],
+    "answer": 2,
+    "explanation": "Verify the vacancy and recruiter independently. Treat unexpected fees as a warning sign."
+  },
+  {
+    "question": "A bank SMS threatens to block your account and includes a link. What should you do?",
+    "options": [
+      "Open the link and log in",
+      "Use your bank's official app or verified contact details",
+      "Reply with your account details"
+    ],
+    "answer": 1,
+    "explanation": "Do not use unexpected links. Contact the bank through a trusted official channel."
+  },
+  {
+    "question": "A friend messages from a new number asking for urgent money. What should you do?",
+    "options": [
+      "Send it immediately",
+      "Verify by calling their known number",
+      "Ask them to send an OTP"
+    ],
+    "answer": 1,
+    "explanation": "Impersonation scams exploit urgency. Verify through a known, separate channel."
+  },
+  {
+    "question": "A website has a padlock icon. Does that prove it is genuine?",
+    "options": [
+      "Yes, always",
+      "No; HTTPS protects the connection but does not prove the site is trustworthy",
+      "Only if it has a logo"
+    ],
+    "answer": 1,
+    "explanation": "Scam websites can also use HTTPS. Check the domain and verify the organization."
+  }
+]

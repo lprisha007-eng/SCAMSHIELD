@@ -1,0 +1,47 @@
+[
+  {
+    "title": "Fake internship offers",
+    "description": "Scammers may impersonate companies, promise selection, or demand a registration or training fee.",
+    "tips": [
+      "Check the role on the company's official careers page.",
+      "Verify the sender's email domain and recruiter identity independently.",
+      "Be cautious of fees or pressure to act quickly."
+    ]
+  },
+  {
+    "title": "UPI payment scams",
+    "description": "A person may claim you must enter a PIN or approve a request to receive money.",
+    "tips": [
+      "A UPI PIN is used to authorize a payment, not to receive money.",
+      "Read the payment screen before approving anything.",
+      "Never share your PIN or OTP."
+    ]
+  },
+  {
+    "title": "Fake KYC and bank messages",
+    "description": "Messages may threaten account suspension and direct you to a fake login page.",
+    "tips": [
+      "Open your bank's official app yourself.",
+      "Do not use links in unexpected messages.",
+      "Call the number printed on your card or official bank website."
+    ]
+  },
+  {
+    "title": "Phishing links",
+    "description": "A link may imitate a familiar brand or use a misleading domain name.",
+    "tips": [
+      "Check the complete domain, not just the logo or page design.",
+      "Do not sign in after following an unexpected message link.",
+      "Navigate to the official website yourself."
+    ]
+  },
+  {
+    "title": "AI voice and impersonation",
+    "description": "A familiar-sounding voice or profile may be copied to request money or confidential details.",
+    "tips": [
+      "Verify unusual requests through a second trusted channel.",
+      "Use a family or team verification phrase if appropriate.",
+      "Do not rely on voice or caller ID alone."
+    ]
+  }
+]

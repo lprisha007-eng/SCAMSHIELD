@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SCAMSHIELD | Cyber Safety Assistant</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <a class="brand" href="#" data-page="dashboard"><span class="brand-mark">S</span><span>SCAM<span class="brand-accent">SHIELD</span><small>CYBER SAFETY ASSISTANT</small></span></a>
+    <div class="nav-label">WORKSPACE</div>
+    <button class="nav-link active" data-page="dashboard">▦ <span>Dashboard</span></button>
+    <button class="nav-link" data-page="checker">⌕ <span>Smart Scam Checker</span></button>
+    <button class="nav-link" data-page="url">↗ <span>URL Scanner</span></button>
+    <button class="nav-link" data-page="screenshot">▧ <span>Screenshot Detector</span></button>
+    <button class="nav-link" data-page="internship">▣ <span>Internship Checker</span></button>
+    <div class="nav-label">LEARN & PROTECT</div>
+    <button class="nav-link" data-page="awareness">◇ <span>Awareness Zone</span></button>
+    <button class="nav-link" data-page="quiz">✳ <span>Cyber Quiz</span></button>
+    <button class="nav-link" data-page="before">✓ <span>Before You Click</span></button>
+    <button class="nav-link" data-page="alerts">◉ <span>Campus Alert Board</span></button>
+    <button class="nav-link" data-page="help">♡ <span>Emergency Help</span></button>
+    <div class="sidebar-foot"><span class="online-dot"></span> Privacy-first demo<br><small>Messages are not saved by this app.</small></div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar"><button id="menuToggle" class="menu-toggle">☰</button><div><span class="eyebrow">NEW HORIZON COLLEGE OF ENGINEERING</span><h1 id="pageTitle">Dashboard</h1></div><div class="top-pill">● PROTOTYPE MODE</div></header>
+
+    <section class="page active" id="dashboard">
+      <div class="hero">
+        <div><div class="eyebrow">YOUR DIGITAL SAFETY STARTS HERE</div><h2>Pause. Check.<br><span>Stay protected.</span></h2><p>Understand suspicious messages, inspect links, and learn how to stay safer online.</p><button class="btn primary" data-go="checker">Check a message <b>→</b></button></div>
+        <div class="hero-shield">⬡<span>✓</span></div>
+      </div>
+      <div class="stat-grid">
+        <div class="stat-card"><span class="stat-icon">⌕</span><strong>01</strong><small>Message analysis</small></div>
+        <div class="stat-card"><span class="stat-icon">↗</span><strong>02</strong><small>URL pattern check</small></div>
+        <div class="stat-card"><span class="stat-icon">▧</span><strong>03</strong><small>Screenshot OCR</small></div>
+        <div class="stat-card"><span class="stat-icon">✳</span><strong>04</strong><small>Learn & practise</small></div>
+      </div>
+      <div class="section-heading"><div><div class="eyebrow">QUICK ACTIONS</div><h3>How can we help you?</h3></div></div>
+      <div class="quick-grid">
+        <button class="quick-card" data-go="checker"><b>⌕</b><strong>Check a message</strong><span>Find common scam warning signs</span></button>
+        <button class="quick-card" data-go="url"><b>↗</b><strong>Inspect a URL</strong><span>Review suspicious link patterns</span></button>
+        <button class="quick-card" data-go="quiz"><b>✳</b><strong>Test your knowledge</strong><span>Try the cyber safety quiz</span></button>
+        <button class="quick-card" data-go="help"><b>♡</b><strong>Need urgent help?</strong><span>Find official reporting guidance</span></button>
+      </div>
+      <div class="notice"><b>⚠ Remember:</b> A low-risk result does not guarantee that a message or website is genuine. Verify unexpected requests independently.</div>
+    </section>
+
+    <section class="page" id="checker">
+      <div class="page-intro"><div class="eyebrow">MESSAGE INTELLIGENCE</div><h2>Smart Scam Checker</h2><p>Paste a suspicious SMS, WhatsApp message, email, or social media message.</p></div>
+      <div class="panel"><label for="messageInput">MESSAGE TO ANALYSE</label><textarea id="messageInput" maxlength="5000" placeholder="Paste your suspicious message here..."></textarea><div class="field-row"><span class="muted">Do not paste real passwords, OTPs, or personal information.</span><span id="charCount">0 / 5000</span></div><div class="button-row"><button class="btn primary" id="analyseBtn">Analyse message →</button><button class="btn secondary" id="sampleMessage">Try sample</button><button class="btn ghost" id="clearMessage">Clear</button></div><div id="messageResult" class="result hidden"></div></div>
+    </section>
+
+    <section class="page" id="url">
+      <div class="page-intro"><div class="eyebrow">LINK INSPECTION</div><h2>URL Safety Scanner</h2><p>Inspect the structure of a link without opening it.</p></div>
+      <div class="panel"><label for="urlInput">SUSPICIOUS URL</label><input id="urlInput" type="text" placeholder="https://example.com/verify"><p class="muted">The prototype checks basic URL patterns only. It does not visit the link or check live threat databases.</p><div class="button-row"><button class="btn primary" id="scanUrlBtn">Scan URL →</button><button class="btn secondary" id="sampleUrl">Try sample</button></div><div id="urlResult" class="result hidden"></div></div>
+    </section>
+
+    <section class="page" id="screenshot">
+      <div class="page-intro"><div class="eyebrow">IMAGE TEXT EXTRACTION</div><h2>Screenshot Scam Detector</h2><p>Upload a screenshot of a suspicious message. Text is extracted in your browser and then analysed.</p></div>
+      <div class="panel"><label for="imageInput">UPLOAD SCREENSHOT</label><input id="imageInput" type="file" accept="image/png,image/jpeg,image/webp"><p class="muted">Use a sample or redacted screenshot. OCR runs using a browser library loaded from a CDN.</p><div class="button-row"><button class="btn primary" id="ocrBtn">Extract & analyse →</button></div><div id="ocrStatus" class="muted"></div><textarea id="ocrText" placeholder="Extracted text will appear here..." readonly></textarea><div id="ocrResult" class="result hidden"></div></div>
+    </section>
+
+    <section class="page" id="internship">
+      <div class="page-intro"><div class="eyebrow">STUDENT-SPECIFIC PROTECTION</div><h2>Internship Offer Checker</h2><p>Review an internship or part-time job message for common warning signs.</p></div>
+      <div class="panel"><label for="internInput">PASTE THE OFFER DETAILS</label><textarea id="internInput" placeholder="Paste internship offer text here..."></textarea><div class="button-row"><button class="btn primary" id="internBtn">Check offer →</button><button class="btn secondary" id="internSample">Try sample offer</button></div><div id="internResult" class="result hidden"></div></div>
+      <div class="notice">Always verify the role, recruiter and application process through the organization's official website. This tool cannot authenticate an employer.</div>
+    </section>
+
+    <section class="page" id="awareness"><div class="page-intro"><div class="eyebrow">KNOW THE WARNING SIGNS</div><h2>Awareness Zone</h2><p>Learn the patterns behind common scams targeting students.</p></div><div id="awarenessGrid" class="content-grid"></div></section>
+    <section class="page" id="quiz"><div class="page-intro"><div class="eyebrow">LEARN BY PRACTISING</div><h2>Cyber Safety Quiz</h2><p>Five quick situations. Choose the safest response.</p></div><div class="panel" id="quizPanel"><div id="quizContent"></div></div></section>
+    <section class="page" id="before"><div class="page-intro"><div class="eyebrow">A 10-SECOND PAUSE</div><h2>Before You Click</h2><p>Use this quick checklist before opening a link, paying, or sharing information.</p></div><div class="panel"><div class="checklist"><label><input type="checkbox"> Do I recognize the sender and expect this message?</label><label><input type="checkbox"> Is the message creating pressure or demanding urgent action?</label><label><input type="checkbox"> Is it asking for money, an OTP, PIN, password, or personal details?</label><label><input type="checkbox"> Have I verified the request through an official, separate channel?</label></div><div class="notice">If anything feels unusual, pause. Do not click or pay until you verify independently.</div><button class="btn secondary" id="resetChecklist">Reset checklist</button></div></section>
+    <section class="page" id="alerts"><div class="page-intro"><div class="eyebrow">COMMUNITY AWARENESS</div><h2>Campus Alert Board</h2><p>Educational examples of scam patterns relevant to students. These are sample awareness alerts, not live incident reports.</p></div><div id="alertGrid" class="content-grid"></div></section>
+    <section class="page" id="help"><div class="page-intro"><div class="eyebrow">GET SUPPORT</div><h2>Emergency Help Centre</h2><p>If you suspect cyber financial fraud, act quickly and use official channels.</p></div><div class="help-grid"><div class="help-card urgent"><span>CYBER FINANCIAL FRAUD HELPLINE</span><strong>1930</strong><p>Call promptly if money has been lost in a cyber financial fraud.</p><a class="btn primary" href="tel:1930">Call 1930</a></div><div class="help-card"><span>OFFICIAL REPORTING PORTAL</span><strong>National Cyber Crime Reporting Portal</strong><p>Use the Government of India's official portal to report cybercrime.</p><a class="btn secondary" href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer">Open official portal ↗</a></div></div><div class="panel"><h3>What to do</h3><ol><li>Stop communicating with the suspected scammer.</li><li>Contact your bank or payment provider using official contact details if a payment is involved.</li><li>Preserve relevant transaction details and messages for reporting.</li><li>Report through the official helpline or portal.</li><li>Do not share OTPs, PINs, passwords, or remote access with anyone claiming to help.</li></ol></div></section>
+
+    <footer>SCAMSHIELD · Community Project · NHCE · Educational prototype only</footer>
+  </main>
+</div>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body></html>

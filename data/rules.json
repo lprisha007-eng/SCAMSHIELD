@@ -1,0 +1,52 @@
+{
+  "text_rules": [
+    {
+      "title": "Urgent pressure",
+      "detail": "The message pressures the reader to act immediately. Scammers often use urgency to prevent careful checking.",
+      "pattern": "\\b(urgent|immediately|within \\d+ hours|act now|last chance|account will be blocked|today only)\\b",
+      "points": 20
+    },
+    {
+      "title": "OTP or PIN request",
+      "detail": "Never share an OTP, UPI PIN, password, or card security code with someone who contacts you.",
+      "pattern": "\\b(share|send|tell|confirm|provide).{0,35}\\b(otp|upi pin|pin|password)\\b|\\b(otp|upi pin)\\b.{0,30}\\b(share|send|tell|provide)\\b",
+      "points": 45
+    },
+    {
+      "title": "Payment or registration fee demand",
+      "detail": "An unexpected fee to receive a job, prize, refund, or benefit is a warning sign. Verify with the official organization.",
+      "pattern": "\\b(registration fee|processing fee|pay now|send money|transfer.*fee|pay.*to receive|deposit.*internship)\\b",
+      "points": 35
+    },
+    {
+      "title": "Prize or reward promise",
+      "detail": "Unexpected prizes and rewards can be used to lure people into sharing information or paying fees.",
+      "pattern": "\\b(you have won|winner|claim your prize|free gift|guaranteed reward|lottery)\\b",
+      "points": 20
+    },
+    {
+      "title": "Account/KYC threat",
+      "detail": "Messages threatening account suspension or KYC deactivation may be impersonation attempts. Contact your bank through its official app or number.",
+      "pattern": "\\b(kyc|account).{0,35}\\b(block|suspend|deactivat|expire|freeze)\\w*\\b|\\b(update kyc|verify your account)\\b",
+      "points": 25
+    },
+    {
+      "title": "Suspicious link language",
+      "detail": "Unexpected links asking you to log in, verify, or claim something should be checked independently.",
+      "pattern": "\\b(click here|verify now|login here|open this link|claim here)\\b",
+      "points": 15
+    },
+    {
+      "title": "Impersonation language",
+      "detail": "A sender claiming to be a bank, police officer, government department, or support team should be independently verified.",
+      "pattern": "\\b(bank officer|police officer|customs officer|customer care|support team|government scheme)\\b",
+      "points": 15
+    },
+    {
+      "title": "Unrealistic job or income promise",
+      "detail": "Very high pay for little work, especially with a fee or pressure to respond, deserves careful verification.",
+      "pattern": "\\b(work from home|earn \\₹?\\s?\\d+|high salary|no experience required|selected for internship)\\b",
+      "points": 15
+    }
+  ]
+}
