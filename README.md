@@ -70,16 +70,6 @@ SCAMSHIELD/
 - The app does not intentionally save submitted message text or screenshots. Flask's development server may still print request metadata in its terminal.
 - Use official channels to verify messages and report incidents.
 
-## 📸 Screenshots
-### Awareness Zone
-![Awareness Zone](Screenshots/Screenshot_2026-12-12_085753.png)
-### Cyber Safety Quiz
-![Cyber Quiz](Screenshots/Screenshot_2026-12-12_085742.png)
-### URL Safety Scanner
-![URL Scanner](Screenshots/Screenshot_2026-12-12_085812.png)
-### Emergency Help Centre
-![Emergency Help](Screenshots/Screenshot_2026-12-12_085713.png)
-
 ## Customizing detection rules
 Edit `data/rules.json`. Each rule has:
 - `title`: short warning name
